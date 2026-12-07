@@ -16,7 +16,7 @@ Here you'll find links to useful jazz resources on the web.
     Venerable site with lots of historical info on a large number of standards.
 
 `Jazz Changes <https://jazzchanges.app/>`_
-    One page for each of 400+ standards: a short listening path of recordings in the order to hear them, with one thing to listen for in each, plus the form, key and changes.
+    One page per standard (379 so far): a short listening path of recordings in the order to hear them, with one thing to listen for in each, plus the form, key and changes.
 
 `iReal Pro jazz standards <https://github.com/mikeoliphant/JazzStandards>`_
     Has lots of jazz standard info in JSON format.
